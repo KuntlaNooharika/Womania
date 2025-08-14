@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Womania – Every Woman’s Story Matters</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom right, #fde2e4, #fad2e1, #c5deff);
+        color: #333;
+        scroll-behavior: smooth;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 20px;
+        background: linear-gradient(135deg, #FFDDE1, #FFE0B3, #E6D0FF);
+        color: #5A3E6D;
+        border-radius: 0 0 30px 30px;
+    }
+
+    header h1 {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 5.5em;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #C85CB0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+
+    header .tagline {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 1.5em;
+        font-weight: 500;
+        color: #8C3AA5;
+        margin-bottom: 20px;
+        letter-spacing: 1px;
+    }
+
+    header p {
+        font-size: 1.2em;
+        max-width: 600px;
+        margin: auto;
+        line-height: 1.7;
+    }
+
+    section {
+        padding: 40px 20px;
+        max-width: 1000px;
+        margin: auto;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 1s ease;
+    }
+
+    section.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .steps {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .step {
+        flex: 1 1 250px;
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .step:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .step h3 {
+        color: #a74ac7;
+        margin-bottom: 12px;
+    }
+
+    .step p {
+        color: #5A3E6D;
+    }
+
+    .stories {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .story {
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+        font-style: italic;
+        position: relative;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .story:before {
+        content: "“";
+        font-size: 3em;
+        color: #a74ac7;
+        position: absolute;
+        top: 10px;
+        left: 15px;
+    }
+
+    .story:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    iframe {
+        width: 100%;
+        height: 500px;
+        border: none;
+        border-radius: 10px;
+        background: white;
+        margin-top: 20px;
+    }
+
+    .cta-btn {
+        display: inline-block;
+        background: #a74ac7;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 20px 0;
+        transition: 0.3s;
+    }
+    .cta-btn:hover {
+        background: #8c3aa5;
+    }
+
+    footer {
+        background: rgba(255,255,255,0.6);
+        padding: 20px;
+        text-align: center;
+        font-size: 0.9em;
+    }
+
+    @media (max-width: 600px) {
+        header h1 { font-size: 3em; flex-direction: column; gap: 10px; }
+        section { padding: 20px 10px; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>
+        <img src="logo.png" alt="Woman Logo" style="width: 60px; height: 60px;">
+        Womania
+    </h1>
+    <p class="tagline">Echoes of Strength</p>
+    <p>Dear Woman, you are a beautiful tapestry of resilience, courage, and grace. Your story matters, your voice matters, and your presence in this world matters. Womania is a gentle space made for you — where your truth is embraced, your strength is celebrated, and your spirit is heard in echoes that never fade. Here, you are not just welcomed, you are cherished.</p>
+</header>
+
+<section>
+    <h2>Soul Of Womania – Why We Are Here</h2>
+    <p>Being a woman who leads — in her career, her family, and her dreams — is a journey of constant balancing, quiet sacrifices, and battles the world may never notice. Some days, it can feel lonely, as if no one understands the weight of your responsibilities or the fears you quietly carry. There are moments when insecurities whisper louder than your dreams, when expectations feel like walls around you, and when you question if your strength is enough.
+
+Womania was created for these moments. It is a safe, honest space where your truth is welcomed without judgment and your journey is honored in all its rawness. Leadership is not defined only by titles, but by the everyday courage to keep going. Resilience is celebrated not only when it wins, but when it simply stands tall in the storm. Your voice — whether a roar or a whisper — is heard, valued, and amplified. This is a place to remind you that you are never truly alone. Your strength can break walls, your light can reach the darkest corners, and your story can inspire another woman to rise. Womania is more than a platform — it’s a movement to remind you of who you are and the unstoppable power you carry.</p>
+</section>
+
+<section>
+    <h2>From Your Heart to the World</h2>
+    <div class="steps">
+        <div class="step">
+            <h3>1️⃣ Share Your Story ✏️</h3>
+            <p>Pour your heart out — a turning point, a challenge, a victory, or a heartfelt letter to your younger self. Every word matters.</p>
+        </div>
+        <div class="step">
+            <h3>2️⃣ Submit Safely 📤</h3>
+            <p>Choose to share anonymously or with your name. This is your safe space — your story, your rules.</p>
+        </div>
+        <div class="step">
+            <h3>3️⃣ Spark Inspiration 💖</h3>
+            <p>Your journey could light the way for another woman, uplift someone feeling low, or remind someone of their own strength.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Share Your Story</h2>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSectgcaqAHnXK6Z1NkiNXlxVHBfY9uItkTgTiI8LNV3_MfNjg/viewform?usp=header" target="_blank" class="cta-btn">💌 Submit Your Story</a>
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSectgcaqAHnXK6Z1NkiNXlxVHBfY9uItkTgTiI8LNV3_MfNjg/viewform?usp=header">Loading…</iframe>
+</section>
+
+<section>
+    <h2>Stories</h2>
+    <div class="stories">
+        <div class="story">
+            Dear Younger Me,  
+            You’ll think strength means never crying. One day, you’ll learn it means showing up, even with tears on your face.
+        </div>
+        <div class="story">
+            This week, I noticed the signs — short temper, headaches. Old me would’ve pushed through. New me closed the laptop and rested.
+        </div>
+        <div class="story">
+            Courage looks different on everyone. Sometimes, it’s speaking up. Sometimes, it’s walking away.
+        </div>
+    </div>
+</section>
+
+<footer>
+    We respect your privacy. Stories may be edited for clarity. You can request removal at any time.
+</footer>
+
+<script>
+    // Fade-in sections on scroll
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1 });
+
+    sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
